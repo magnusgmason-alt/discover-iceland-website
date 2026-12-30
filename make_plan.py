@@ -1,5 +1,5 @@
 """Generate plan-your-trip.html (served at /plan-your-trip): one landing page that ties
-together the itineraries, the /map trip planner and the Complete Guide with its buy button.
+together the itineraries, the /map trip planner and the Complete Travel Guide with its buy button.
 Good page to send ad and social traffic to. build.py runs it after make_articles."""
 import html
 import json
@@ -18,7 +18,7 @@ SCRIPT = re.search(r"<script>(.*?)</script>", index, re.S).group(1)
 SCRIPT = SCRIPT.split("// Checklist sign-up")[0] + "\n})();"
 # The buy block (price + Apple Pay button) is taken from the homepage, so both always match.
 m = re.search(r'<div class="dbook-buy">.*?</p></div>', index, re.S)
-BUY = m.group(0) if m else '<a class="btn primary" href="/complete-guide">Get the Complete Guide</a>'
+BUY = m.group(0) if m else '<a class="btn primary" href="/complete-guide">Get the Complete Travel Guide</a>'
 
 
 def sitewide(fragment):
@@ -127,9 +127,9 @@ def main():
 
     topics = "".join(f'<a href="/journal#{k}">{html.escape(name)}</a>' for k, name, *_ in make_articles.CLUSTERS)
 
-    title = "Plan Your Iceland Trip: Itineraries, Interactive Map and Complete Guide"
+    title = "Plan Your Iceland Trip: Itineraries, Interactive Map and Complete Travel Guide"
     desc = ("Plan your Iceland trip in three steps: pick a 3, 5, 7 or 10-day itinerary, build your own route on our "
-            "interactive map, and take the Complete Guide with you.")
+            "interactive map, and take the Complete Travel Guide with you.")
     ld = {"@context": "https://schema.org", "@type": "WebPage", "name": title, "url": SITE + "/plan-your-trip",
           "description": desc,
           "hasPart": [{"@type": "Article", "headline": by[s]["title"], "url": f"{SITE}/blog/{s}"} for _, s in days]}
@@ -200,12 +200,12 @@ def main():
     <img class="bgimg" src="/assets/img/book-bg-guide-1800.jpg" alt="" loading="lazy" decoding="async" style="object-position:50% 72%">
     <div class="container wrap">
       <div class="cov">
-        <a href="/complete-guide"><img src="/assets/img/cover-guide-900.jpg?v=2" alt="Cover of Discover Iceland, the Complete Guide" width="900" height="1350" loading="lazy" decoding="async"></a>
+        <a href="/complete-guide"><img src="/assets/img/cover-guide-900.jpg?v=3" alt="Cover of Discover Iceland, the Complete Travel Guide" width="900" height="1350" loading="lazy" decoding="async"></a>
         {BUY}
       </div>
       <div>
         <p class="eyebrow">Step 3 · Take the guide</p>
-        <h2>Discover Iceland: the Complete Guide.</h2>
+        <h2>Discover Iceland: the Complete Travel Guide.</h2>
         <p class="lead">Everything on this site, and much more, in one book you can read offline on the road: every region, our own maps and practical advice, checked against official sources.</p>
         <ul>
           <li>Region by region, from Reykjavík to the Westfjords and the highlands</li>

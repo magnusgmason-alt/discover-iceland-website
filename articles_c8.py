@@ -158,7 +158,7 @@ ARTICLES = [
 <li><strong>Expect parking fees.</strong> Many popular sites charge for parking, often through an app, and some private sites charge entry.</li>
 <li><strong>Start early.</strong> Tour buses reach the Golden Circle and south coast from mid-morning. Arrive before 9 am, or late in the long summer evenings, for quieter visits.</li>
 </ul>
-<p>For bases along the way, see <a href="/blog/where-to-stay-in-iceland">where to stay in Iceland</a>, and for cars, buses and flights read <a href="/blog/getting-around-iceland">getting around Iceland</a>. If you like to plan on paper, our <a href="/#guides">Complete Guide to Iceland</a> has every highlight on this map with routes and maps for the road.</p>
+<p>For bases along the way, see <a href="/blog/where-to-stay-in-iceland">where to stay in Iceland</a>, and for cars, buses and flights read <a href="/blog/getting-around-iceland">getting around Iceland</a>. If you like to plan on paper, our <a href="/#guides">Complete Travel Guide to Iceland</a> has every highlight on this map with routes and maps for the road.</p>
 """,
         "checked_note": "Facts checked October 2026. Volcanic activity on the Reykjanes peninsula can close the Blue Lagoon and nearby roads at short notice; check vedur.is and safetravel.is. Highland road opening dates, entry and parking fees change every year.",
         "sources": [
@@ -572,7 +572,7 @@ ARTICLES = [
 <li><strong>Two weeks:</strong> add Snæfellsnes and the Westfjords, or the highlands in summer.</li>
 <li><strong>Winter:</strong> stay in one region, either the south or the north around Akureyri, and follow the weather.</li>
 </ul>
-<p>For the top sights in every region on one map, read our guide to <a href="/blog/things-to-do-in-iceland">things to do in Iceland</a> or open the interactive <a href="/highlights">highlights map</a>. To choose bases, see <a href="/blog/where-to-stay-in-iceland">where to stay in Iceland</a>. Our printed <a href="/#guides">Complete Guide to Iceland</a> also covers every region with maps for the road.</p>
+<p>For the top sights in every region on one map, read our guide to <a href="/blog/things-to-do-in-iceland">things to do in Iceland</a> or open the interactive <a href="/highlights">highlights map</a>. To choose bases, see <a href="/blog/where-to-stay-in-iceland">where to stay in Iceland</a>. Our printed <a href="/#guides">Complete Travel Guide to Iceland</a> also covers every region with maps for the road.</p>
 <p class="callout">Distances look short on the map, but weather sets the pace. Check road.is and vedur.is every day, and allow spare time when you cross from one region to the next.</p>
 """,
         "checked_note": "Facts checked October 2026. Population and area figures are 2025 official regional statistics. Highland road dates, ferry schedules and volcanic activity on Reykjanes change; check road.is, vedur.is and safetravel.is.",

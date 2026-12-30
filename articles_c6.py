@@ -138,7 +138,7 @@ ARTICLES = [
 <p class="callout"><strong>Leave no trace:</strong> at natural springs, take every bit of rubbish home, never use soap or shampoo in the water, and use the toilets at the car park. Several springs on private land have closed in the past because visitors left a mess.</p>
 <h2>What should you bring to a hot spring in Iceland?</h2>
 <p>Bring a swimsuit, a quick-dry towel and a plastic bag for wet things. Lagoons rent towels and swimwear, but at natural springs you carry everything. Add a warm hat for winter soaks, sandals or water shoes for rocky pools, and a few coins or a card for honesty boxes and parking. Keep your phone in a dry bag, and never take photos in changing rooms.</p>
-<p>For more ideas on where to bathe as you travel, browse our <a href="/highlights">Iceland highlights map</a>. If you like having it all on paper, our <a href="/#guides">printed Complete Guide</a> covers the hot springs region by region.</p>
+<p>For more ideas on where to bathe as you travel, browse our <a href="/highlights">Iceland highlights map</a>. If you like having it all on paper, our <a href="/#guides">printed Complete Travel Guide</a> covers the hot springs region by region.</p>
 """,
         "checked_note": "Facts checked October 2026. Lagoon prices are dynamic and change by season and time slot. The Blue Lagoon can close at short notice during volcanic unrest on the Reykjanes peninsula; check vedur.is, safetravel.is and the operator's site before you go.",
         "sources": [

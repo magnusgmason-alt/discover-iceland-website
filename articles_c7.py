@@ -137,7 +137,7 @@ ARTICLES = [
 <h2>When is the best time to visit Iceland's volcanoes?</h2>
 <p>Summer is the best time for most volcanoes. From late June to early September the highland roads to Askja, Holuhraun and Laki are usually open, the trails are clear of snow and you have long days. See our guide to the <a href="/blog/best-time-to-visit-iceland">best time to visit Iceland</a> for month-by-month weather.</p>
 <p>The Reykjanes trails, the lava tunnels near Reykjavík, Krafla and Hverfjall can be visited much of the year, but winter brings ice, snow and very short days. Þríhnúkagígur runs only from May to October. If an eruption starts, tour operators run trips only when authorities allow it, which is often the safest way to see one.</p>
-<p>For the wider picture of what to see between volcanoes, our <a href="/highlights">Iceland highlights map</a> shows the main sights, and our printed <a href="/#guides">Complete Guide to Iceland</a> covers the volcanic regions in more depth.</p>
+<p>For the wider picture of what to see between volcanoes, our <a href="/highlights">Iceland highlights map</a> shows the main sights, and our printed <a href="/#guides">Complete Travel Guide to Iceland</a> covers the volcanic regions in more depth.</p>
 """,
         "checked_note": "Facts checked October 2026. Volcanic activity changes fast, especially on the Reykjanes Peninsula: check vedur.is and safetravel.is before you travel. Highland road opening dates and tour seasons change every year.",
         "sources": [

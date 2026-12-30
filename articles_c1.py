@@ -141,7 +141,7 @@ ARTICLES = [
 <li>Offline maps on your phone, because signal drops in the east and north.</li>
 <li>Snacks and water for the long empty stretches, and a phone charger for the car.</li>
 </ul>
-<p>Before you go, leave a travel plan on SafeTravel and save 112, the emergency number. If you want everything in one place on the road, our <a href="/#guides">printed Complete Guide to Iceland</a> covers the Ring Road region by region.</p>
+<p>Before you go, leave a travel plan on SafeTravel and save 112, the emergency number. If you want everything in one place on the road, our <a href="/#guides">printed Complete Travel Guide to Iceland</a> covers the Ring Road region by region.</p>
 """,
         "checked_note": "Facts checked October 2026. Road lengths, single-lane bridge counts, the Vaðlaheiðargöng toll and parking fees change; check road.is, veggjald.is and each site's own page before you travel, and check road and weather conditions every day.",
         "sources": [
@@ -304,7 +304,7 @@ ARTICLES = [
 <p>Book the beds in this order: the Skaftafell area and Höfn, then Vík, then Egilsstaðir and Mývatn. These are small places with few rooms, and they fill months ahead in summer. Akureyri and Reykjavík have the most choice. Two nights in Egilsstaðir mean you can leave your bags in one place for day 6. On Snæfellsnes, Grundarfjörður puts you closest to Kirkjufell, while Stykkishólmur has more restaurants and the ferry to the Westfjords. Our guide to <a href="/blog/where-to-stay-in-iceland">where to stay in Iceland</a> compares each base.</p>
 <h2>When is the best time for a 10-day Ring Road trip?</h2>
 <p>June to early September is best. Stuðlagil and the Öxi pass are easiest in summer, and the long days let you walk in the evening. In September the first dark nights bring a chance of northern lights; see our <a href="/northern-lights">northern lights guide</a>. In winter, read our <a href="/blog/iceland-ring-road-winter">Ring Road in winter</a> guide before committing to the full loop.</p>
-<p>For rules, tolls and fuel on the road, see our <a href="/blog/iceland-ring-road-guide">complete Ring Road guide</a>. If you like a book on the dashboard, our <a href="/#guides">Complete Guide to Iceland</a> follows the same loop.</p>
+<p>For rules, tolls and fuel on the road, see our <a href="/blog/iceland-ring-road-guide">complete Ring Road guide</a>. If you like a book on the dashboard, our <a href="/#guides">Complete Travel Guide to Iceland</a> follows the same loop.</p>
 """,
         "checked_note": "Facts checked October 2026. Distances are approximate. Stuðlagil's colour, the Öxi pass and Route 864 depend on the season; check road.is and vedur.is each day, and confirm toll and parking fees before you travel.",
         "sources": [
@@ -558,7 +558,7 @@ ARTICLES = [
 <h2>Can you see the northern lights in 3 days?</h2>
 <p>From September to April you have a chance, but three nights is a short window. You need clear skies, solar activity and darkness away from city lights. Check the aurora forecast on vedur.is each evening and drive out of town if it is clear. Our <a href="/northern-lights">northern lights guide</a> has the details.</p>
 <h2>What if you have a day or two more?</h2>
-<p>With a fourth day, add Snæfellsnes or stay a night in Vík and continue to Skaftafell and Jökulsárlón. With a week, drive the full loop with our <a href="/blog/iceland-ring-road-7-days">7-day Ring Road itinerary</a>. All the bigger routes start from our <a href="/blog/iceland-ring-road-guide">complete Ring Road guide</a>. If you want a compact book for the trip, our <a href="/#guides">Complete Guide to Iceland</a> covers Reykjavík and the south in detail.</p>
+<p>With a fourth day, add Snæfellsnes or stay a night in Vík and continue to Skaftafell and Jökulsárlón. With a week, drive the full loop with our <a href="/blog/iceland-ring-road-7-days">7-day Ring Road itinerary</a>. All the bigger routes start from our <a href="/blog/iceland-ring-road-guide">complete Ring Road guide</a>. If you want a compact book for the trip, our <a href="/#guides">Complete Travel Guide to Iceland</a> covers Reykjavík and the south in detail.</p>
 """,
         "checked_note": "Facts checked October 2026. Distances and times are approximate. Reykjanes volcanic activity changes quickly; check vedur.is and safetravel.is before visiting the Blue Lagoon area, and road.is before every drive.",
         "sources": [
@@ -738,7 +738,7 @@ ARTICLES = [
 <h2>How much longer do drives take in winter?</h2>
 <p>Add at least an hour or two to each driving day in winter, and more in snow or wind. You will drive slower on ice, stop to clear windows and wait for snowploughs, and in midwinter you only have about four hours of daylight in Reykjavík. Mountain passes such as Holtavörðuheiði, Öxnadalsheiði and Möðrudalsöræfi can close for hours or days.</p>
 <p class="callout"><strong>Plan by daylight, not distance.</strong> In winter, keep each day's drive to two or three hours and finish before dark. Check road.is and vedur.is every morning.</p>
-<p>Read our <a href="/blog/iceland-ring-road-winter">Ring Road in winter</a> guide before booking a winter loop, and our <a href="/blog/iceland-ring-road-guide">complete Ring Road guide</a> for the rules of the road. Our <a href="/#guides">printed Complete Guide to Iceland</a> covers each region along the way.</p>
+<p>Read our <a href="/blog/iceland-ring-road-winter">Ring Road in winter</a> guide before booking a winter loop, and our <a href="/blog/iceland-ring-road-guide">complete Ring Road guide</a> for the rules of the road. Our <a href="/#guides">printed Complete Travel Guide to Iceland</a> covers each region along the way.</p>
 <h2>Where are the longest gaps between services?</h2>
 <p>The south-west and the Akureyri area have fuel, food and toilets every few dozen kilometres. The gaps open up in three places. East of Vík, Kirkjubæjarklaustur is the next fuel stop, about 75 km away. Between Höfn and Egilsstaðir, stations are few, so fill up in Höfn. And on the high plateau between Mývatn and Egilsstaðir there is almost nothing for long stretches, and this is also where temperatures run lowest in winter. Keep the tank above half on all three and carry water and snacks.</p>
 <h2>How do you plan your own Ring Road days?</h2>

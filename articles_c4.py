@@ -119,7 +119,7 @@ ARTICLES = [
 <li><strong>Start with a full tank.</strong> Fill up in Reykjavík; the loop passes through villages, but the stops themselves are spread out.</li>
 <li><strong>Check conditions.</strong> Look at the road map on umferdin.is and the forecast on vedur.is before you leave, especially from October to April.</li>
 </ul>
-<p>For general driving rules and car hire, see <a href="/blog/getting-around-iceland">getting around Iceland</a>. If you like having the route on paper, our Complete Guide to Iceland, one of our <a href="/#guides">printed guidebooks</a>, has the Golden Circle with maps and timings.</p>
+<p>For general driving rules and car hire, see <a href="/blog/getting-around-iceland">getting around Iceland</a>. If you like having the route on paper, our Complete Travel Guide to Iceland, one of our <a href="/#guides">printed guidebooks</a>, has the Golden Circle with maps and timings.</p>
 """,
         "checked_note": "Facts checked October 2026. Parking fees, entry prices and opening hours change, and the Secret Lagoon price is the latest published figure we could find (2025). Driving times are approximate summer times; check umferdin.is and vedur.is before you set off.",
         "sources": [
