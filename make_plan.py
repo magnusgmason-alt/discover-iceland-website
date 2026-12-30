@@ -200,7 +200,7 @@ def main():
     <img class="bgimg" src="/assets/img/book-bg-guide-1800.jpg" alt="" loading="lazy" decoding="async" style="object-position:50% 72%">
     <div class="container wrap">
       <div class="cov">
-        <a href="/complete-guide"><img src="/assets/img/cover-guide-900.jpg" alt="Cover of Discover Iceland, the Complete Guide" width="900" height="1350" loading="lazy" decoding="async"></a>
+        <a href="/complete-guide"><img src="/assets/img/cover-guide-900.jpg?v=2" alt="Cover of Discover Iceland, the Complete Guide" width="900" height="1350" loading="lazy" decoding="async"></a>
         {BUY}
       </div>
       <div>
